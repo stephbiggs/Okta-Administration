@@ -42,6 +42,6 @@ Viewed registered administrator devices to understand how Okta manages trusted d
 Reviewed Okta audit logs to monitor administrative activity, investigate issues, and maintain security visibility and compliance within the environment.
 
 <b><a href="https://github.com/stephbiggs/PowerShell-Overview
-">Powershellk Overview</a></b>
+">Powershell Overview</a></b>
 
 Executed basic PowerShell commands to filter and sort data, retrieve information, and perform common administrative tasks used in Identity and Access Management.
